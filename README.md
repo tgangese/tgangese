@@ -49,6 +49,6 @@
 - Team contributor (CampusFlow)
 
 
-### 【entity-GitHub¦canonical_name=GitHub】 Stats
+### Github Stats
 ![tgangese's Stats](https://github-readme-stats.vercel.app/api?username=tgangese&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tgangese&layout=compact&theme=tokyonight)
