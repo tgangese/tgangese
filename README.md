@@ -49,6 +49,5 @@
 - Team contributor (CampusFlow)
 
 
-### Github Stats
 ![tgangese's Stats](https://github-readme-stats.vercel.app/api?username=tgangese&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tgangese&layout=compact&theme=tokyonight)
