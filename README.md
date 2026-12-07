@@ -19,7 +19,6 @@
 | **AI Spam Detector** | Classify SMS/Email as Spam or Ham using TF-IDF + Naive Bayes | 96.5% Accuracy, Precision 1.00 for Spam |
 | **AI-Data-Cleaning** | Cleaning dirty shop sales data with Pandas to make it ready for ML | Core ML pipeline skill |
 | **TradeFlow** | Sales & profit tracker for shop owners — supermarkets, boutiques, pharmacies, stalls. Voice AI, photo receipts | Building scalable AI products for real businesses |
-| **embeddings-twin-project** | Vector search & semantic search for smarter product search | LLM / RAG fundamentals |
 | **CampusFlow CLI** | Team-built CLI for campus operations, ticket search & reports | Collaboration + Go + CLI tools |
 | **Market Women AI** | Specialized version of TradeFlow tailored for market women traders | User-focused adaptation |
 
@@ -49,12 +48,6 @@
 - Business cost first — I ask "What does a mistake cost?" before I pick a metric
 - Team contributor (CampusFlow)
 
-### Connect
-- 【entity-GitHub¦canonical_name=GitHub】: @tgangese
-- Focus: AI tools for SMEs, telecom, and real businesses
-- Looking for: AI/ML Engineer internships — January 2027, remote / international
-
----
 
 ### 【entity-GitHub¦canonical_name=GitHub】 Stats
 ![tgangese's Stats](https://github-readme-stats.vercel.app/api?username=tgangese&show_icons=true&theme=tokyonight)
